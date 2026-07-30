@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clear Summit Advisors — Independent UCaaS &amp; Telecom Advisory</title>
+<meta name="description" content="Independent technology advisory for UCaaS and telecom. We represent you, not a carrier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #12181c;
+    --paper: #f4f1ea;
+    --slate: #4a5560;
+    --line: #cfc7b5;
+    --brass: #a8712f;
+    --brass-soft: #c9925a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* ---------- Signature element: converging lines ---------- */
+  .paths {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    display: block;
+    margin: 0 auto 8px;
+  }
+  .paths path {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 1.25;
+  }
+  .paths path.active {
+    stroke: var(--brass);
+    stroke-width: 1.75;
+  }
+  .paths circle {
+    fill: var(--brass);
+  }
+
+  header {
+    padding: 76px 0 8px;
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-size: 12.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--slate);
+    font-weight: 500;
+    margin-bottom: 30px;
+  }
+
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-size: clamp(34px, 6vw, 52px);
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+
+  .tagline {
+    font-size: 18px;
+    color: var(--slate);
+    max-width: 480px;
+    margin: 0 auto;
+    font-weight: 400;
+  }
+
+  .rule {
+    height: 1px;
+    background: var(--line);
+    margin: 56px 0;
+    border: none;
+  }
+
+  .stance {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 23px;
+    line-height: 1.55;
+    color: var(--ink);
+    max-width: 620px;
+  }
+
+  .stance strong {
+    font-weight: 600;
+    color: var(--brass);
+  }
+
+  section.services h2 {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--slate);
+    font-weight: 600;
+    margin-bottom: 28px;
+  }
+
+  .service-list {
+    list-style: none;
+    display: grid;
+    gap: 0;
+  }
+
+  .service-list li {
+    padding: 20px 0;
+    border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+  }
+
+  .service-list li:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .service-name {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .service-note {
+    font-size: 14.5px;
+    color: var(--slate);
+    text-align: right;
+    max-width: 260px;
+  }
+
+  footer {
+    padding: 64px 0 90px;
+    text-align: center;
+  }
+
+  footer p.lead {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    margin-bottom: 22px;
+    color: var(--ink);
+  }
+
+  .email-link {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 14px 30px;
+    border: 1px solid var(--ink);
+    border-radius: 2px;
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+
+  .email-link:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  .fine {
+    margin-top: 34px;
+    font-size: 13px;
+    color: var(--slate);
+    opacity: 0.8;
+  }
+
+  @media (max-width: 520px) {
+    header { padding: 54px 0 4px; }
+    .stance { font-size: 20px; }
+    .service-list li { flex-direction: column; gap: 6px; }
+    .service-note { text-align: left; max-width: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header>
+    <svg class="paths" viewBox="0 0 420 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M 20 15 C 140 15, 260 75, 400 75" />
+      <path d="M 20 45 C 140 45, 260 45, 400 45" class="active" />
+      <path d="M 20 75 C 140 75, 260 15, 400 15" />
+      <circle cx="400" cy="45" r="3.5" />
+    </svg>
+    <div class="eyebrow">Clear Summit Advisors</div>
+    <h1>Independent advisory for UCaaS &amp; telecom.</h1>
+    <p class="tagline">We represent you in the market — not a carrier, not a platform.</p>
+  </header>
+
+  <hr class="rule">
+
+  <section>
+    <p class="stance">
+      Most communications and telecom providers can only offer their own platform. We work across the market instead — taking the time to understand a business's actual situation, then <strong>matching it to whichever provider genuinely fits</strong>. The result is a recommendation built around the outcome, not a quota.
+    </p>
+  </section>
+
+  <hr class="rule">
+
+  <section class="services">
+    <h2>What we help with</h2>
+    <ul class="service-list">
+      <li>
+        <span class="service-name">Unified Communications (UCaaS) Strategy</span>
+        <span class="service-note">The right platform for how the team actually works</span>
+      </li>
+      <li>
+        <span class="service-name">Carrier &amp; Provider Sourcing</span>
+        <span class="service-note">One search across the market, not one vendor's catalog</span>
+      </li>
+      <li>
+        <span class="service-name">Contact Center Solutions</span>
+        <span class="service-note">Built around customers, not a feature list</span>
+      </li>
+      <li>
+        <span class="service-name">SD-WAN &amp; Connectivity</span>
+        <span class="service-note">Infrastructure that supports the plan</span>
+      </li>
+      <li>
+        <span class="service-name">Vendor &amp; Contract Management</span>
+        <span class="service-note">An advocate through the relationship, not just the sale</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    <p class="lead">Have a situation worth a second opinion?</p>
+    <a class="email-link" href="mailto:hello@clearsummitadvisors.com">hello@clearsummitadvisors.com</a>
+    <p class="fine">Clear Summit Advisors — independent technology advisory</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
